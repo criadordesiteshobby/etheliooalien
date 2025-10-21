@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ethelio — A Jornada</title>
+  <style>
+    /* Estilo simples, visual espacial */
+    :root{
+      --bg:#06060b;
+      --card: rgba(255,255,255,0.04);
+      --accent:#6ee7f3;
+      --glass: rgba(255,255,255,0.02);
+    }
+    html,body{height:100%;margin:0;font-family:Inter,system-ui,Arial,sans-serif;background: radial-gradient(ellipse at 20% 10%, rgba(110,231,243,0.06), transparent 10%), radial-gradient(ellipse at 80% 90%, rgba(140,86,255,0.04), transparent 10%), var(--bg); color:#e6eef6;}
+    header{padding:28px 18px;text-align:center;border-bottom:1px solid rgba(255,255,255,0.03)}
+    header h1{margin:0;font-size:28px;letter-spacing:1px}
+    main{max-width:960px;margin:28px auto;padding:18px}
+    .card{background:var(--card);border-radius:12px;padding:18px;margin-bottom:18px;box-shadow:0 6px 20px rgba(0,0,0,0.6);border:1px solid rgba(255,255,255,0.02)}
+    .lead{color:var(--accent);font-weight:600;margin-bottom:10px}
+    .story p{line-height:1.5;margin:10px 0}
+    .center{text-align:center}
+    .rps {display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:center;}
+    .choice {background:var(--glass);border:1px solid rgba(255,255,255,0.03);padding:14px 20px;border-radius:10px;cursor:pointer;user-select:none;min-width:110px;text-align:center}
+    .choice:hover{transform:translateY(-4px);transition:all .18s}
+    .result {font-size:18px;margin-top:12px}
+    .small{font-size:13px;color:#b8d7df}
+    footer{padding:18px;text-align:center;color:#9fb8c2;font-size:13px}
+    .discord-note{margin-top:12px;padding:12px;border-radius:8px;background:rgba(255,255,255,0.02);border:1px dashed rgba(255,255,255,0.02)}
+    .btn {display:inline-block;padding:10px 16px;border-radius:8px;background:linear-gradient(180deg,#0b83a4,#066a86);color:white;text-decoration:none;border:0;cursor:pointer}
+    .meta {display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:center;margin-top:10px}
+    .credits{font-size:12px;color:#8db3bd;margin-top:10px}
+    @media (max-width:520px){
+      .choice{min-width:90px;padding:10px}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🛸 ETHELIO — Uma amizade interestelar 🛸</h1>
+    <div class="small">História + Mini-Jogo: Pedra, Papel e Tesoura — COMUNIDADE DO DISCORD ATIVA</div>
+  </header>
+
+  <main>
+    <!-- HISTÓRIA -->
+    <article class="card story" id="story">
+      <div class="lead">A história de Ethelio</div>
+      <p>De uma galáxia longínqua chamada <strong>Elstrim</strong>, veio um bebê chamado <strong>Ethelio</strong>. Seu mundo estava em guerra com Marte <img src="—" alt=""> conflitos que consumiram recursos e esperança. Para protegê-lo, cientistas de Elstrim enviaram Ethelio em uma cápsula, e ele aterrissou na Terra.</p>
+      <p>Quando Ethelio tinha 5 anos, encontrou seu primeiro amigo humano: <strong>Cesar</strong>, que tinha 8 anos. Nascia ali uma ligação que transcenderia tempo e espaço. Cesar ajudou Ethelio, ensinou-lhe palavras, brincadeiras e o calor de um lar humano.</p>
+      <p>Com o tempo, Ethelio sonhou em ver outros mundos e decidiu viajar aos Estados Unidos — um passo para se aproximar de Marte. Cesar ajudou a arrumar uma passagem improvável: usando contatos, economias e uma coragem ingênua de criança, eles conseguiram fazer com que Ethelio embarcasse.</p>
+      <p>Ethelio não buscava turismo — seu objetivo, confuso e ousado, era infiltrar-se em um foguete rumo a Marte, descobrir a verdade da guerra de Elstrim e, se possível, voltar à Lua que guardava memórias de sua espécie. Depois de se despedirem, Ethelio partiu. A família de Cesar esperou; passaram 11 anos até que Ethelio sumisse de novo na imensidão.</p>
+      <p>Cesar cresceu. Aos 24 anos, determinado, ingressou em faculdades públicas, tornou-se astronauta e pediu à NASA que construísse a melhor nave que pudesse alcançar as fronteiras da nossa galáxia. Seu destino: reencontrar Ethelio.</p>
+      <p>Ao chegar, Cesar viu que as brigas entre planetas persistiam — mundos atacando mundos. Ele avistou Ethelio em fuga numa nave; Ethelio também o viu. Reuniram-se. A família de Ethelio juntou-se à nave. Sem muitas palavras, foram levados — primeiro a Marte, depois à Lua e além — onde encontraram outras espécies, novas culturas e aprendizados que duraram milênios.</p>
+      <p>No fim de 11.000 anos, eles retornaram. A amizade entre Ethelio e Cesar resistiu ao tempo e à guerra; viveram, juntos, uma vida longa e cheia de histórias entre estrelas.</p>
+      <div class="credits">Quer mudar algum trecho da história? Posso editar o texto ou fazer outras versões (cômica, sombria, épica, etc.).</div>
+    </article>
+
+    <!-- JOGO RPS -->
+    <section class="card center" id="game">
+      <div class="lead">Mini-jogo: Pedra ✊ / Papel ✋ / Tesoura ✌️</div>
+      <div class="small">Jogue contra o Ethelio. Se Ethelio ganhar, a página mostra que <strong>o Eterno</strong> está jogando junto.</div>
+
+      <div style="margin-top:14px" class="rps">
+        <div class="choice" data-move="pedra">✊ Pedra</div>
+        <div class="choice" data-move="papel">✋ Papel</div>
+        <div class="choice" data-move="tesoura">✌️ Tesoura</div>
+      </div>
+
+      <div class="result center" id="result" aria-live="polite" style="min-height:56px"></div>
+
+      <div class="meta">
+        <div class="small" id="score">Você: 0 — Ethelio: 0 — Empates: 0</div>
+        <button class="btn" id="reset">Reiniciar Placar</button>
+      </div>
+
+      <div class="discord-note">
+        <strong>Observação sobre o Discord:</strong>
+        <p class="small">O botão abaixo leva ao servidor que você indicou: <code>https://discord.gg/BQkKcsWX8</code></p>
+      </div>
+
+      <!-- BOTÃO DISCORD ATIVADO -->
+      <div style="margin-top:12px" class="center">
+        <a id="discordBtn" class="btn" href="https://discord.gg/BQkKcsWX8" target="_blank" rel="noopener noreferrer">
+          Entrar na comunidade do Ethelio (Discord)
+        </a>
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer>
+    <div>Feito com carinho — mundo criado por você, site criado por mim.</div>
+  </footer>
+
+  <script>
+    // ---------- LÓGICA DO JOGO ----------
+    (function(){
+      let you = 0, ethelio = 0, ties = 0;
+      const scoreEl = document.getElementById('score');
+      const resultEl = document.getElementById('result');
+      const choices = Array.from(document.querySelectorAll('.choice'));
+
+      function updateScore(){
+        scoreEl.textContent = `Você: ${you} — Ethelio: ${ethelio} — Empates: ${ties}`;
+      }
+
+      function compMove(){
+        const arr = ['pedra','papel','tesoura'];
+        return arr[Math.floor(Math.random()*3)];
+      }
+
+      function decide(user, comp){
+        if(user === comp) return 'empate';
+        if((user==='pedra' && comp==='tesoura') || (user==='papel' && comp==='pedra') || (user==='tesoura' && comp==='papel')) return 'vitoria';
+        return 'derrota';
+      }
+
+      choices.forEach(ch => {
+        ch.addEventListener('click', () => {
+          const user = ch.getAttribute('data-move');
+          const comp = compMove();
+          const res = decide(user, comp);
+          if(res === 'empate'){
+            ties++;
+            resultEl.innerHTML = `<div><strong>Empate!</strong> Ambos escolheram <em>${comp}</em>.</div>`;
+          } else if(res === 'vitoria'){
+            you++;
+            resultEl.innerHTML = `<div><strong>Você venceu!</strong> Você: ${user} — Ethelio: ${comp}.</div>`;
+          } else {
+            ethelio++;
+            resultEl.innerHTML = `<div><strong>Ethelio venceu!</strong> Você: ${user} — Ethelio: ${comp}.</div>`;
+            resultEl.innerHTML += `<div style="margin-top:8px;color:var(--accent)"><em>O Eterno está jogando junto.</em></div>`;
+          }
+          updateScore();
+        });
+      });
+
+      document.getElementById('reset').addEventListener('click', () => {
+        you = ethelio = ties = 0;
+        updateScore();
+        resultEl.textContent = '';
+      });
+
+      updateScore();
+    })();
+  </script>
+</body>
+</html>
